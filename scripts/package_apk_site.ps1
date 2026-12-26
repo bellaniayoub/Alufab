@@ -72,5 +72,5 @@ Write-Host "  SHA-256 : $sha256"
 Write-Host ""
 Write-Host "Next step — push to GitHub:" -ForegroundColor Yellow
 Write-Host "  git add distribution .github"
-Write-Host '  git commit -m "Publish AluFab Pro APK v' + $version + '"'
+Write-Host "  git commit -m `"Publish AluFab Pro APK v$version`""
 Write-Host "  git push origin main"

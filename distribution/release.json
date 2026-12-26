@@ -1,10 +1,10 @@
-{
-  "appName": "AluFab Pro",
-  "version": "1.0.0",
-  "buildDate": "En attente de compilation APK",
-  "sizeMb": "",
-  "sha256": "",
-  "apkPath": "./downloads/alufab-pro.apk",
-  "whatsappNumber": "",
-  "ready": false
+﻿{
+    "appName":  "AluFab Pro",
+    "version":  "1.0.0",
+    "buildDate":  "26/12/2026 23:36",
+    "sizeMb":  "24.3",
+    "sha256":  "d3d85c52534327ca7a1091ca7b02d4f1ef836e45b6d3bda7e514ea7afce90787",
+    "apkPath":  "./downloads/alufab-pro.apk",
+    "whatsappNumber":  "",
+    "ready":  true
 }
